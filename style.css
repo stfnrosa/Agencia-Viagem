@@ -1,0 +1,132 @@
+:root {
+      --cor-fundo: #172326;
+      --cor-vermelha: #d71920;
+      --cor-card: #111;
+    }
+
+    body {
+      background-color: var(--cor-fundo);
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    h1 {
+      color: #050505;
+      font-size: clamp(1.6rem, 4vw, 2.6rem);
+      font-weight: 800;
+    }
+
+    h2 {
+      font-size: clamp(1.3rem, 3vw, 2rem);
+    }
+
+    p,
+    label,
+    input,
+    select,
+    button {
+      font-size: clamp(0.9rem, 2vw, 1rem);
+    }
+
+    .titulo-area{
+      padding: 35px 15px 25px;
+      text-align: center;
+    }
+
+    .titulo-area h1{
+      color: white;
+    }
+
+
+    .pacote-card {
+      min-height: 230px;
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      color: white;
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .pacote-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.55);
+    }
+
+    .pacote-card .card-body {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+    }
+
+    .pacote-card h2,
+    .pacote-card .preco {
+      margin: 0;
+      line-height: 1.1;
+    }
+
+    .pacote-card h2 {
+      margin-bottom: 10px;
+    }
+
+    .pacote-card input {
+      display: none;
+    }
+
+    .pacote-card.selecionado {
+      outline: 4px solid var(--cor-vermelha);
+    }
+
+    .preco {
+      font-size: clamp(1.8rem, 5vw, 2.4rem);
+      font-weight: bold;
+    }
+
+    .btn-vermelho {
+      background-color: var(--cor-vermelha);
+      color: white;
+      border: none;
+      font-weight: bold;
+    }
+
+    .btn-vermelho:hover {
+      background-color: #b8141a;
+      color: white;
+    }
+
+    .formulario-box,
+    .resumo-box {
+      background-color: #f8f9fa;
+      color: #111;
+      border-radius: 14px;
+      padding: 25px;
+    }
+
+    .resultado-total {
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      font-weight: bold;
+      color: var(--cor-vermelha);
+    }
+
+    @media (max-width: 576px) {
+      mobile-label {
+        display: none;
+      }
+
+      .titulo-area {
+        padding-top: 25px;
+      }
+
+      .pacote-card {
+        min-height: 190px;
+      }
+    }
